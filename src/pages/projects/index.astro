@@ -1,5 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import projects from '../../data/career-os/projects.json';
+
+const orderedProjects = [...projects]
+  .sort((a, b) => a.order - b.order);
 ---
 
 <BaseLayout
@@ -26,68 +31,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   <section class="projects-section">
     <div class="container">
       <div class="project-grid">
-        <article class="project-card">
-          <span class="project-card__number">01</span>
-
-          <div>
-            <p class="project-card__category">
-              Remote Sensing · Climate
-            </p>
-
-            <h3>
-              Cloud-Fog Reduction Ratio Research
-            </h3>
-
-            <p>
-              Satellite-based quantification of cloud-fog-induced
-              reductions in near-surface solar radiation.
-            </p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <span class="project-card__number">02</span>
-
-          <div>
-            <p class="project-card__category">
-              Earth System Modeling
-            </p>
-
-            <h3>
-              Sub-daily Cloud-Fog and Vegetation Response
-            </h3>
-
-            <p>
-              Modeling photosynthesis and transpiration responses under
-              contrasting sub-daily cloud-fog conditions.
-            </p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <span class="project-card__number">03</span>
-
-          <div>
-            <p class="project-card__category">
-              GIS · Applied Data
-            </p>
-
-            <h3>
-              Weather–Transportation Analytics & GIS Platform
-            </h3>
-
-            <p>
-              Analysis and visualization of weather-related transportation
-              patterns using integrated geographic datasets.
-            </p>
-          </div>
-        </article>
+        {orderedProjects.map((project) => (
+          <ProjectCard project={project} />
+        ))}
       </div>
-
-      <p class="portfolio-note">
-        Additional projects will be populated from Career OS in the next
-        development stage.
-      </p>
     </div>
   </section>
 </BaseLayout>
@@ -95,11 +42,5 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 <style>
   .projects-section {
     padding-bottom: var(--space-section);
-  }
-
-  .portfolio-note {
-    margin-top: 2rem;
-    color: var(--color-text-muted);
-    font-size: 0.9rem;
   }
 </style>

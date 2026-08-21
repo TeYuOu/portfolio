@@ -1,0 +1,406 @@
+[
+  {
+    "id": "cloud-fog-reduction-ratio",
+    "slug": "cloud-fog-reduction-ratio",
+    "title": "Cloud-Fog Reduction Ratio Research",
+    "category": "Remote Sensing · Climate",
+    "summary": "Quantifying cloud-fog-induced reductions in near-surface solar radiation using high-resolution satellite observations.",
+    "featured": true,
+    "order": 1,
+    "domains": [
+      {
+        "id": "earth-system-climate-science",
+        "title": "Earth System & Climate Science"
+      },
+      {
+        "id": "geospatial-earth-observation",
+        "title": "Geospatial & Earth Observation"
+      },
+      {
+        "id": "data-science-scientific-computing",
+        "title": "Data Science & Scientific Computing"
+      }
+    ],
+    "skills": [
+      {
+        "id": "scientific-data-analysis",
+        "title": "Scientific Data Analysis"
+      },
+      {
+        "id": "geospatial-analysis",
+        "title": "Geospatial Analysis"
+      },
+      {
+        "id": "remote-sensing",
+        "title": "Remote Sensing"
+      },
+      {
+        "id": "data-integration",
+        "title": "Data Integration"
+      },
+      {
+        "id": "scientific-visualization",
+        "title": "Scientific Visualization"
+      },
+      {
+        "id": "scientific-writing",
+        "title": "Scientific Writing"
+      }
+    ],
+    "tools": [
+      {
+        "id": "python",
+        "title": "Python"
+      }
+    ],
+    "methods": [
+      {
+        "id": "reduction-ratio-method",
+        "title": "Reduction Ratio Method"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "grl-reduction-ratio-manuscript",
+        "title": "Quantifying Cloud-Fog-Induced Reductions in Near-Surface Solar Radiation Using the Reduction Ratio Method",
+        "subtype": "publication"
+      },
+      {
+        "id": "agu-2025-reduction-ratio-poster",
+        "title": "Quantifying Near-Surface Solar Radiation Reduction Using a Normalized Reduction Ratio Method and its Applications",
+        "subtype": "conference-poster"
+      },
+      {
+        "id": "tga-2025-reduction-ratio-poster",
+        "title": "A Simple Method for Quantifying Cloud-Fog Induced Reduction in Solar Radiation Using High Spatiotemporal Geostationary Satellite Data",
+        "subtype": "conference-poster"
+      },
+      {
+        "id": "tga-2025-poster-excellence-award",
+        "title": "Taiwan Geoscience Assembly 2025 Poster Excellence Award",
+        "subtype": "award"
+      }
+    ]
+  },
+  {
+    "id": "sub-daily-cloud-fog-vegetation-response",
+    "slug": "sub-daily-cloud-fog-vegetation-response",
+    "title": "Sub-daily Cloud-Fog and Vegetation Response",
+    "category": "Earth System Modeling",
+    "summary": "Investigating how sub-daily cloud-fog conditions alter photosynthesis and transpiration in a montane cloud forest.",
+    "featured": true,
+    "order": 2,
+    "domains": [
+      {
+        "id": "earth-system-climate-science",
+        "title": "Earth System & Climate Science"
+      },
+      {
+        "id": "data-science-scientific-computing",
+        "title": "Data Science & Scientific Computing"
+      },
+      {
+        "id": "software-research-computing",
+        "title": "Software & Research Computing"
+      }
+    ],
+    "skills": [
+      {
+        "id": "scientific-data-analysis",
+        "title": "Scientific Data Analysis"
+      },
+      {
+        "id": "machine-learning",
+        "title": "Machine Learning"
+      },
+      {
+        "id": "earth-system-modeling",
+        "title": "Earth System Modeling"
+      },
+      {
+        "id": "data-integration",
+        "title": "Data Integration"
+      },
+      {
+        "id": "scientific-visualization",
+        "title": "Scientific Visualization"
+      },
+      {
+        "id": "scientific-writing",
+        "title": "Scientific Writing"
+      }
+    ],
+    "tools": [
+      {
+        "id": "python",
+        "title": "Python"
+      },
+      {
+        "id": "community-land-model",
+        "title": "Community Land Model (CLM)"
+      }
+    ],
+    "methods": [
+      {
+        "id": "agglomerative-hierarchical-clustering",
+        "title": "Agglomerative Hierarchical Clustering"
+      },
+      {
+        "id": "composite-analysis",
+        "title": "Composite Analysis"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "masters-thesis-sub-daily-cloud-fog",
+        "title": "Characterizing the Impacts of Sub-daily Cloud-Fog on Vegetation Response in a Montane Cloud Forest Site",
+        "subtype": "report"
+      },
+      {
+        "id": "graduate-seminar-2026-sub-daily-cloud-fog",
+        "title": "Characterizing the Impacts of Sub-daily Cloud-Fog on Vegetation Response in a Montane Cloud Forest Site",
+        "subtype": "other"
+      }
+    ]
+  },
+  {
+    "id": "weather-transportation-analytics-gis-platform",
+    "slug": "weather-transportation-analytics-gis-platform",
+    "title": "Weather–Transportation Analytics & GIS Platform",
+    "category": "GIS · Applied Data",
+    "summary": "Integrating weather and transportation data to examine rainfall-related mobility patterns and support GIS-based analysis.",
+    "featured": true,
+    "order": 3,
+    "domains": [
+      {
+        "id": "geospatial-earth-observation",
+        "title": "Geospatial & Earth Observation"
+      },
+      {
+        "id": "data-science-scientific-computing",
+        "title": "Data Science & Scientific Computing"
+      }
+    ],
+    "skills": [
+      {
+        "id": "scientific-data-analysis",
+        "title": "Scientific Data Analysis"
+      },
+      {
+        "id": "geospatial-analysis",
+        "title": "Geospatial Analysis"
+      },
+      {
+        "id": "gis",
+        "title": "GIS"
+      },
+      {
+        "id": "data-integration",
+        "title": "Data Integration"
+      },
+      {
+        "id": "scientific-visualization",
+        "title": "Scientific Visualization"
+      }
+    ],
+    "tools": [
+      {
+        "id": "html",
+        "title": "HTML"
+      }
+    ],
+    "methods": [],
+    "evidence": [
+      {
+        "id": "weather-hackathon-2023-written-report",
+        "title": "晴雨 × 交通 — 2023 Weather Hackathon Written Report",
+        "subtype": "report"
+      },
+      {
+        "id": "weather-hackathon-2023-final-presentation",
+        "title": "晴雨 × 交通 — 2023 Weather Hackathon Final Presentation",
+        "subtype": "conference-presentation"
+      }
+    ]
+  },
+  {
+    "id": "landsat-forest-fire-vegetation-change",
+    "slug": "landsat-forest-fire-vegetation-change",
+    "title": "Landsat Forest-Fire Vegetation Change Analysis",
+    "category": "Remote Sensing · GIS",
+    "summary": "Using Landsat imagery and geospatial analysis to examine vegetation changes associated with forest-fire disturbance.",
+    "featured": false,
+    "order": 4,
+    "domains": [
+      {
+        "id": "geospatial-earth-observation",
+        "title": "Geospatial & Earth Observation"
+      },
+      {
+        "id": "data-science-scientific-computing",
+        "title": "Data Science & Scientific Computing"
+      }
+    ],
+    "skills": [
+      {
+        "id": "remote-sensing",
+        "title": "Remote Sensing"
+      },
+      {
+        "id": "geospatial-analysis",
+        "title": "Geospatial Analysis"
+      },
+      {
+        "id": "gis",
+        "title": "GIS"
+      },
+      {
+        "id": "scientific-visualization",
+        "title": "Scientific Visualization"
+      }
+    ],
+    "tools": [
+      {
+        "id": "google-earth-engine",
+        "title": "Google Earth Engine"
+      }
+    ],
+    "methods": [],
+    "evidence": []
+  },
+  {
+    "id": "ground-solar-radiation-satellite-cloud-types",
+    "slug": "ground-solar-radiation-satellite-cloud-types",
+    "title": "Ground Solar Radiation under Satellite-Retrieved Cloud Types",
+    "category": "Satellite Meteorology · Data Analysis",
+    "summary": "Analyzing ground solar radiation under satellite-retrieved cloud-type conditions using environmental observations and computational workflows.",
+    "featured": false,
+    "order": 5,
+    "domains": [
+      {
+        "id": "earth-system-climate-science",
+        "title": "Earth System & Climate Science"
+      },
+      {
+        "id": "geospatial-earth-observation",
+        "title": "Geospatial & Earth Observation"
+      },
+      {
+        "id": "data-science-scientific-computing",
+        "title": "Data Science & Scientific Computing"
+      }
+    ],
+    "skills": [
+      {
+        "id": "scientific-data-analysis",
+        "title": "Scientific Data Analysis"
+      },
+      {
+        "id": "remote-sensing",
+        "title": "Remote Sensing"
+      },
+      {
+        "id": "data-integration",
+        "title": "Data Integration"
+      },
+      {
+        "id": "scientific-visualization",
+        "title": "Scientific Visualization"
+      }
+    ],
+    "tools": [
+      {
+        "id": "python",
+        "title": "Python"
+      }
+    ],
+    "methods": [],
+    "evidence": []
+  },
+  {
+    "id": "long-term-summer-winter-climate-change",
+    "slug": "long-term-summer-winter-climate-change",
+    "title": "Long-Term Changes in Summer and Winter Length and Temperature Distributions in Taiwan",
+    "category": "Climate Analysis",
+    "summary": "Examining long-term changes in summer and winter duration and temperature distributions across Taiwan.",
+    "featured": false,
+    "order": 6,
+    "domains": [
+      {
+        "id": "earth-system-climate-science",
+        "title": "Earth System & Climate Science"
+      },
+      {
+        "id": "data-science-scientific-computing",
+        "title": "Data Science & Scientific Computing"
+      }
+    ],
+    "skills": [
+      {
+        "id": "scientific-data-analysis",
+        "title": "Scientific Data Analysis"
+      },
+      {
+        "id": "scientific-visualization",
+        "title": "Scientific Visualization"
+      }
+    ],
+    "tools": [],
+    "methods": [
+      {
+        "id": "percentile-based-thresholding",
+        "title": "Percentile-Based Thresholding"
+      },
+      {
+        "id": "probability-density-analysis",
+        "title": "Probability Density Analysis"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "long-term-climate-data-coursework-report",
+        "title": "Analysis and Application of Climate Data — Project 5",
+        "subtype": "report"
+      }
+    ]
+  },
+  {
+    "id": "science-communication-2020-geography-conference",
+    "slug": "science-communication-2020-geography-conference",
+    "title": "Science Communication from the 2020 Geography Conference",
+    "category": "Science Communication",
+    "summary": "Translating research presented at an academic geography conference into accessible public-facing science communication.",
+    "featured": false,
+    "order": 7,
+    "domains": [
+      {
+        "id": "scientific-communication-collaboration",
+        "title": "Scientific Communication & Collaboration"
+      }
+    ],
+    "skills": [
+      {
+        "id": "science-communication",
+        "title": "Science Communication"
+      },
+      {
+        "id": "scientific-writing",
+        "title": "Scientific Writing"
+      }
+    ],
+    "tools": [],
+    "methods": [],
+    "evidence": [
+      {
+        "id": "geography-ecosystem-services-article",
+        "title": "地理學與生態系統服務和生態系統評估",
+        "subtype": "publication"
+      },
+      {
+        "id": "radar-satellite-land-monitoring-article",
+        "title": "雷達衛星在未來國土監測的角色與發展",
+        "subtype": "publication"
+      }
+    ]
+  }
+]
