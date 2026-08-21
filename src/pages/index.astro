@@ -1,17 +1,219 @@
 ---
-
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">
+        Atmospheric Science · Geospatial Data · Scientific Computing
+      </p>
+
+      <h1>
+        Understanding Earth systems through data.
+      </h1>
+
+      <p class="lead hero-description">
+        I work across climate science, remote sensing, geospatial analysis,
+        and scientific computing to investigate how environmental systems
+        change and interact.
+      </p>
+
+      <div class="hero-links">
+        <a class="primary-link" href="/projects/">
+          Explore my work
+        </a>
+
+        <a class="secondary-link" href="/about/">
+          About me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2>Research and applied projects</h2>
+        </div>
+
+        <a class="arrow-link" href="/projects/">
+          View all work
+        </a>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <span class="project-card__number">01</span>
+
+          <div>
+            <p class="project-card__category">
+              Remote Sensing · Climate
+            </p>
+
+            <h3>
+              Cloud-Fog Reduction Ratio Research
+            </h3>
+
+            <p>
+              Quantifying cloud-fog-induced reductions in near-surface
+              solar radiation using high-resolution satellite observations.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="project-card__number">02</span>
+
+          <div>
+            <p class="project-card__category">
+              Earth System Modeling
+            </p>
+
+            <h3>
+              Sub-daily Cloud-Fog and Vegetation Response
+            </h3>
+
+            <p>
+              Investigating how sub-daily cloud-fog conditions alter
+              photosynthesis and transpiration in a montane cloud forest.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="project-card__number">03</span>
+
+          <div>
+            <p class="project-card__category">
+              GIS · Applied Data
+            </p>
+
+            <h3>
+              Weather–Transportation Analytics & GIS Platform
+            </h3>
+
+            <p>
+              Integrating weather and transportation data to examine
+              rainfall-related mobility patterns and support GIS-based
+              decision making.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section focus-section">
+    <div class="container">
+      <p class="eyebrow">Focus</p>
+
+      <h2>
+        From environmental observations to interpretable insights.
+      </h2>
+
+      <div class="focus-grid">
+        <div class="focus-item">
+          <h3>Earth Observation</h3>
+          <p>
+            Satellite remote sensing and geospatial data for observing
+            environmental variability across space and time.
+          </p>
+        </div>
+
+        <div class="focus-item">
+          <h3>Climate & Ecosystems</h3>
+          <p>
+            Land–atmosphere interactions, cloud-fog environments,
+            vegetation responses, and climate variability.
+          </p>
+        </div>
+
+        <div class="focus-item">
+          <h3>Scientific Computing</h3>
+          <p>
+            Reproducible workflows combining environmental data,
+            numerical models, machine learning, and visualization.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding-top: clamp(6rem, 12vw, 10rem);
+    padding-bottom: clamp(3.5rem, 6vw, 5rem);
+  }
+
+  .hero h1 {
+    max-width: 950px;
+    margin-bottom: 2rem;
+  }
+
+  .hero-description {
+    max-width: 720px;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-links {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .primary-link,
+  .secondary-link {
+    display: inline-flex;
+    min-height: 48px;
+    padding-inline: 1.25rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+    font-size: 0.94rem;
+    font-weight: 600;
+  }
+
+  .primary-link {
+    background: var(--color-text);
+    color: white;
+  }
+
+  .secondary-link {
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+  }
+
+  .section-heading {
+    display: flex;
+    margin-bottom: 2rem;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .section-heading h2 {
+    max-width: 680px;
+    margin-bottom: 0;
+  }
+
+  .focus-section h2 {
+    max-width: 780px;
+    margin-bottom: 3rem;
+  }
+
+  @media (max-width: 700px) {
+    .section-heading {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .hero-links {
+      align-items: stretch;
+      flex-direction: column;
+    }
+  }
+</style>

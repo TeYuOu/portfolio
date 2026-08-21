@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Work — Te-Yu Ou"
+  description="Selected research and applied projects by Te-Yu Ou."
+>
+  <section class="page-header">
+    <div class="container">
+      <div class="reading-width">
+        <p class="eyebrow">Work</p>
+
+        <h1>
+          Research and applied projects.
+        </h1>
+
+        <p class="lead">
+          Selected work across climate science, Earth observation,
+          geospatial analysis, modeling, and scientific computing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section">
+    <div class="container">
+      <div class="project-grid">
+        <article class="project-card">
+          <span class="project-card__number">01</span>
+
+          <div>
+            <p class="project-card__category">
+              Remote Sensing · Climate
+            </p>
+
+            <h3>
+              Cloud-Fog Reduction Ratio Research
+            </h3>
+
+            <p>
+              Satellite-based quantification of cloud-fog-induced
+              reductions in near-surface solar radiation.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="project-card__number">02</span>
+
+          <div>
+            <p class="project-card__category">
+              Earth System Modeling
+            </p>
+
+            <h3>
+              Sub-daily Cloud-Fog and Vegetation Response
+            </h3>
+
+            <p>
+              Modeling photosynthesis and transpiration responses under
+              contrasting sub-daily cloud-fog conditions.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="project-card__number">03</span>
+
+          <div>
+            <p class="project-card__category">
+              GIS · Applied Data
+            </p>
+
+            <h3>
+              Weather–Transportation Analytics & GIS Platform
+            </h3>
+
+            <p>
+              Analysis and visualization of weather-related transportation
+              patterns using integrated geographic datasets.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <p class="portfolio-note">
+        Additional projects will be populated from Career OS in the next
+        development stage.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .projects-section {
+    padding-bottom: var(--space-section);
+  }
+
+  .portfolio-note {
+    margin-top: 2rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+  }
+</style>

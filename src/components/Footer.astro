@@ -1,0 +1,50 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>Te-Yu Ou</strong>
+      <p>
+        Research, data, and Earth systems.
+      </p>
+    </div>
+
+    <p class="copyright">
+      © {year}
+    </p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    margin-top: 3rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .footer-inner {
+    display: flex;
+    width: min(calc(100% - 64px), var(--max-width));
+    margin-inline: auto;
+    padding-block: 3rem;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .footer-inner p {
+    margin: 0.35rem 0 0;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+  }
+
+  .copyright {
+    white-space: nowrap;
+  }
+
+  @media (max-width: 850px) {
+    .footer-inner {
+      width: min(calc(100% - 40px), var(--max-width));
+    }
+  }
+</style>
