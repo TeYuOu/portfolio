@@ -7,6 +7,27 @@
     "summary": "Quantifying cloud-fog-induced reductions in near-surface solar radiation using high-resolution satellite observations.",
     "featured": true,
     "order": 1,
+    "narrative": {
+      "context": "Cloud-fog can substantially reduce the solar radiation reaching the land surface, affecting surface energy availability and ecosystem processes. However, its influence is difficult to compare consistently across locations and seasons because the background level of available solar radiation also varies.",
+      "question": "Can cloud-fog-induced reductions in near-surface solar radiation be quantified with a simple normalized metric that supports consistent comparison across space, season, terrain, and land-cover conditions?",
+      "approach": "I used satellite-retrieved near-surface solar radiation across Taiwan and applied the Reduction Ratio framework, which expresses the reduction relative to a locally defined maximum-availability condition. Rainy periods were excluded to better isolate cloud-fog-related reductions. I then analyzed the spatial and seasonal patterns of the resulting solar-radiation Reduction Ratio and compared them across montane cloud forests, other forests, and non-forest areas, while also examining the influence of winter northeasterly weather conditions.",
+      "contribution": "I developed and implemented the analysis workflow for applying the Reduction Ratio framework to high-spatiotemporal-resolution solar-radiation data. My work included processing and integrating environmental and geospatial datasets, designing the comparative analyses across seasons and land types, evaluating terrain- and weather-related spatial patterns, and producing the scientific visualizations used to communicate the results.",
+      "outcome": "The analysis revealed clear seasonal differences in cloud-fog-related solar-radiation reduction. Summer reductions were strongest over Taiwan's mid-elevation mountainous areas and were generally greater in montane cloud forests than in other land-cover categories. In winter, the strongest reductions shifted toward northeastern Taiwan, where prevailing northeasterly conditions exerted a strong control on the spatial pattern. The project demonstrates how a normalized reduction metric can translate satellite-derived solar-radiation data into an interpretable diagnostic of cloud-fog influence."
+    },
+    "visuals": [
+      {
+        "src": "/images/projects/cloud-fog-reduction-ratio/cloud-fog-reduction-method.webp",
+        "placement": "approach",
+        "alt": "Illustration of the Reduction Ratio method comparing maximum available solar radiation with a reduced single-day solar radiation curve.",
+        "caption": "Reduction Ratio quantifies the fraction of solar-radiation reduction relative to the locally available maximum condition."
+      },
+      {
+        "src": "/images/projects/cloud-fog-reduction-ratio/cloud-fog-seasonal-patterns.webp",
+        "placement": "outcome",
+        "alt": "Maps and statistical comparisons showing seasonal and land-type patterns of solar-radiation Reduction Ratio across Taiwan.",
+        "caption": "Spatial and land-type patterns of Reduction Ratio. The upper row represents summer conditions and the lower row winter conditions, highlighting the shift from mid-elevation mountain maxima in summer toward northeastern Taiwan in winter."
+      }
+    ],
     "domains": [
       {
         "id": "earth-system-climate-science",
@@ -90,6 +111,14 @@
     "summary": "Investigating how sub-daily cloud-fog conditions alter photosynthesis and transpiration in a montane cloud forest.",
     "featured": true,
     "order": 2,
+    "narrative": {
+      "context": "Montane cloud forests are frequently exposed to rapidly changing cloud and fog conditions that modify both solar radiation and atmospheric moisture demand. These sub-daily environmental changes can affect plant carbon uptake and water loss, yet their physiological impacts are difficult to isolate from daily or seasonal averages alone.",
+      "question": "How do contrasting sub-daily cloud-fog conditions alter photosynthesis and transpiration in a montane cloud forest, and what environmental mechanisms explain these vegetation responses?",
+      "approach": "I analyzed long-term hourly meteorological observations from the Alishan montane cloud-forest environment and used agglomerative hierarchical clustering to identify recurring diurnal solar-radiation patterns representing different cloud-fog conditions. These observed environmental patterns were then used to drive single-point Community Land Model 5.0 simulations. I compared changes in solar radiation, vapor pressure deficit, photosynthesis, transpiration, and stomatal conductance across the identified patterns to investigate the mechanisms linking cloud-fog conditions to vegetation responses.",
+      "contribution": "I designed the end-to-end research workflow, including environmental-data processing, identification of sub-daily cloud-fog patterns, CLM5.0 experimental design and simulation, extraction and analysis of plant physiological variables, and development of the figures used to interpret the coupled environmental and vegetation responses. I also integrated observational pattern analysis with process-based land-surface modeling to connect changes in atmospheric conditions with simulated ecosystem physiology.",
+      "outcome": "The results indicate that cloud-fog conditions reduce both incoming solar radiation and vapor pressure deficit, producing different effects on plant carbon and water exchange. Reduced light limits photosynthesis, but the concurrent decrease in atmospheric demand helps maintain relatively high stomatal conductance and partially offsets the light limitation. Transpiration, in contrast, is strongly suppressed under the lower vapor pressure deficit. Together, these responses show that sub-daily cloud-fog can reduce vegetation water loss while partially sustaining photosynthetic carbon uptake."
+    },
+    "visuals": [],
     "domains": [
       {
         "id": "earth-system-climate-science",
@@ -171,6 +200,14 @@
     "summary": "Integrating weather and transportation data to examine rainfall-related mobility patterns and support GIS-based analysis.",
     "featured": true,
     "order": 3,
+    "narrative": {
+      "context": "Rainfall can rapidly change urban travel behavior and create additional pressure on already congested transportation systems. In Taipei's Neihu Science Park, where commuting demand is concentrated and multiple transportation modes interact, understanding how weather conditions affect mobility requires combining meteorological, transportation, and geographic information rather than examining each dataset separately.",
+      "question": "How can weather and transportation datasets be integrated to identify rainfall-related changes in urban mobility and support clearer geographic interpretation of transportation conditions?",
+      "approach": "I integrated multiple transportation datasets, including YouBike usage, bus origin–destination information, Taipei Metro ridership, and road congestion data, with meteorological and forecast information such as station observations and quantitative precipitation forecasts. The analysis compared transportation conditions under rainy and non-rainy periods and used GIS-based visualization to examine where weather-related mobility changes occurred. The project also developed a prototype concept for an interactive GIS platform that could organize weather and transportation information by transportation mode and geographic area.",
+      "contribution": "I focused on the geospatial analysis and visualization components of the project. I integrated heterogeneous geographic datasets, translated transportation and weather records into comparable spatial representations, and developed maps and visual analyses for communicating rainfall-related mobility patterns. I also contributed to the design of the GIS platform concept, including how users could explore transportation modes, geographic areas, and location-specific information.",
+      "outcome": "The project demonstrated that rainfall affects different transportation modes in distinct ways and that combining weather and mobility data can reveal patterns that are difficult to identify from individual datasets alone. The resulting analyses and GIS prototype provided a practical framework for presenting weather-sensitive transportation information and illustrated how environmental data can be transformed into decision-oriented geospatial products."
+    },
+    "visuals": [],
     "domains": [
       {
         "id": "geospatial-earth-observation",
@@ -231,6 +268,8 @@
     "summary": "Using Landsat imagery and geospatial analysis to examine vegetation changes associated with forest-fire disturbance.",
     "featured": false,
     "order": 4,
+    "narrative": null,
+    "visuals": [],
     "domains": [
       {
         "id": "geospatial-earth-observation",
@@ -276,6 +315,8 @@
     "summary": "Analyzing ground solar radiation under satellite-retrieved cloud-type conditions using environmental observations and computational workflows.",
     "featured": false,
     "order": 5,
+    "narrative": null,
+    "visuals": [],
     "domains": [
       {
         "id": "earth-system-climate-science",
@@ -325,6 +366,8 @@
     "summary": "Examining long-term changes in summer and winter duration and temperature distributions across Taiwan.",
     "featured": false,
     "order": 6,
+    "narrative": null,
+    "visuals": [],
     "domains": [
       {
         "id": "earth-system-climate-science",
@@ -372,6 +415,8 @@
     "summary": "Translating research presented at an academic geography conference into accessible public-facing science communication.",
     "featured": false,
     "order": 7,
+    "narrative": null,
+    "visuals": [],
     "domains": [
       {
         "id": "scientific-communication-collaboration",

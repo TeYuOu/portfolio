@@ -11,6 +11,21 @@ interface Evidence extends Relation {
   subtype: string;
 }
 
+interface Narrative {
+  context: string;
+  question: string;
+  approach: string;
+  contribution: string;
+  outcome: string;
+}
+
+interface Visual {
+  src: string;
+  placement: 'approach' | 'outcome';
+  alt: string;
+  caption: string;
+}
+
 interface Project {
   id: string;
   slug: string;
@@ -19,6 +34,8 @@ interface Project {
   summary: string;
   featured: boolean;
   order: number;
+  narrative: Narrative | null;
+  visuals: Visual[];
   domains: Relation[];
   skills: Relation[];
   tools: Relation[];
@@ -42,6 +59,9 @@ interface Props {
 }
 
 const { project } = Astro.props;
+
+const visualsFor = (placement: Visual['placement']) =>
+  project.visuals.filter((visual) => visual.placement === placement);
 
 const formatSubtype = (value: string) =>
   value
@@ -82,19 +102,71 @@ const formatSubtype = (value: string) =>
     <div class="container">
       <div class="project-layout">
         <div class="project-main">
-          <section class="detail-section">
-            <p class="detail-label">
-              Project
-            </p>
+          {project.narrative ? (
+            <>
+              <section class="detail-section">
+                <p class="detail-label">Context</p>
+                <h2>Why this problem matters</h2>
+                <p>{project.narrative.context}</p>
+              </section>
 
-            <h2>
-              Overview
-            </h2>
+              <section class="detail-section">
+                <p class="detail-label">Question</p>
+                <h2>What I wanted to understand</h2>
+                <p class="question-text">
+                  {project.narrative.question}
+                </p>
+              </section>
 
-            <p class="overview">
-              {project.summary}
-            </p>
-          </section>
+              <section class="detail-section">
+                <p class="detail-label">Approach</p>
+                <h2>How I approached it</h2>
+                <p>{project.narrative.approach}</p>
+
+                {visualsFor('approach').map((visual) => (
+                  <figure class="project-figure">
+                    <img
+                      src={visual.src}
+                      alt={visual.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption>{visual.caption}</figcaption>
+                  </figure>
+                ))}
+              </section>
+
+              <section class="detail-section">
+                <p class="detail-label">My Contribution</p>
+                <h2>What I contributed</h2>
+                <p>{project.narrative.contribution}</p>
+              </section>
+
+              <section class="detail-section">
+                <p class="detail-label">Outcome</p>
+                <h2>What came out of the work</h2>
+                <p>{project.narrative.outcome}</p>
+
+                {visualsFor('outcome').map((visual) => (
+                  <figure class="project-figure">
+                    <img
+                      src={visual.src}
+                      alt={visual.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption>{visual.caption}</figcaption>
+                  </figure>
+                ))}
+              </section>
+            </>
+          ) : (
+            <section class="detail-section">
+              <p class="detail-label">Project</p>
+              <h2>Overview</h2>
+              <p>{project.summary}</p>
+            </section>
+          )}
 
           {project.evidence.length > 0 && (
             <section class="detail-section">
@@ -196,7 +268,7 @@ const formatSubtype = (value: string) =>
 
   .back-link {
     display: inline-block;
-    margin-bottom: 5rem;
+    margin-bottom: 3.5rem;
     color: var(--color-text-muted);
     font-size: 0.9rem;
   }
@@ -211,7 +283,7 @@ const formatSubtype = (value: string) =>
 
   .project-heading h1 {
     margin-bottom: 2rem;
-    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-size: clamp(2.8rem, 5.5vw, 4.6rem);
   }
 
   .project-heading .lead {
@@ -253,9 +325,37 @@ const formatSubtype = (value: string) =>
     margin-bottom: 1.5rem;
   }
 
-  .overview {
+  .detail-section > p:last-child {
+    margin-bottom: 0;
     color: var(--color-text-muted);
     font-size: 1.08rem;
+  }
+
+  .question-text {
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--color-accent);
+    color: var(--color-text) !important;
+    font-size: 1.18rem !important;
+    line-height: 1.65;
+  }
+
+  .project-figure {
+    margin: 2.5rem 0 0;
+  }
+
+  .project-figure img {
+    width: 100%;
+    height: auto;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .project-figure figcaption {
+    margin-top: 0.85rem;
+    color: var(--color-text-muted);
+    font-size: 0.82rem;
+    line-height: 1.55;
   }
 
   .project-meta {
